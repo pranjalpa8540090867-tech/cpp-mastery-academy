@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" role="img" aria-label="C++ Mastery Academy">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#2f7df6" />
+      <stop offset="100%" stop-color="#1449d8" />
+    </linearGradient>
+  </defs>
+  <rect width="512" height="512" rx="112" fill="url(#bg)" />
+  <rect x="28" y="28" width="456" height="456" rx="88" fill="none" stroke="rgba(255,255,255,0.22)" stroke-width="8" />
+  <text
+    x="256"
+    y="302"
+    text-anchor="middle"
+    font-family="JetBrains Mono, Consolas, monospace"
+    font-size="192"
+    font-weight="800"
+    fill="#ffffff"
+    letter-spacing="-6"
+  >C++</text>
+  <text
+    x="256"
+    y="392"
+    text-anchor="middle"
+    font-family="Inter, system-ui, sans-serif"
+    font-size="42"
+    font-weight="700"
+    fill="rgba(255,255,255,0.88)"
+    letter-spacing="4"
+  >MASTERY</text>
+</svg>

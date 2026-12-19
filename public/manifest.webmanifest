@@ -1,0 +1,20 @@
+{
+  "name": "C++ Mastery Academy",
+  "short_name": "C++ Mastery",
+  "description": "From Absolute Beginner to Advanced Problem Solver. Interactive C++ tutorials, progressive practice, AI tutor, Fill-in-the-Code tests, and mastery tracking.",
+  "start_url": "/dashboard",
+  "scope": "/",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#0b0f17",
+  "theme_color": "#1a5eeb",
+  "categories": ["education", "developer tools"],
+  "icons": [
+    {
+      "src": "/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
