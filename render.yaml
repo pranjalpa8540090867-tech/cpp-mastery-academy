@@ -20,17 +20,11 @@ services:
       - key: CORS_ORIGIN
         sync: false
       - key: CODE_RUNNER_PROVIDER
-        value: judge0
-      - key: JUDGE0_URL
-        sync: false
-      - key: JUDGE0_API_KEY
-        sync: false
-      - key: JUDGE0_API_HOST
-        sync: false
-      - key: JUDGE0_CPP17_LANG_ID
-        value: "54"
-      - key: JUDGE0_CPP20_LANG_ID
-        value: "105"
+        value: wandbox
+      - key: WANDBOX_URL
+        value: https://wandbox.org/api/compile.json
+      - key: WANDBOX_COMPILER
+        value: gcc-head
       - key: AI_PROVIDER
         value: auto
       - key: GEMINI_API_KEY
